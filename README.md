@@ -1,97 +1,49 @@
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?color=00BFFF&size=30&center=true&vCenter=true&width=800&lines=Olá,+eu+sou+Luan+Robert;Cientista+de+Dados+em+Formação;Dashboards+|+Análise+de+Dados+|+Automação" />
-</p>
+# Luan Robert
 
----
+**Assistente de e-commerce com atuação em análise de dados | PySpark, Databricks, SQL e Python**
 
-# 👨‍💻 Sobre mim
+Sou assistente de e-commerce em uma grande varejista da Região Norte, em Manaus, e atuo também com análise de dados, gerando insights para a gestão. Construo pipelines em PySpark e Databricks que viram relatórios e alertas para a operação no interior do Amazonas.
 
-Sou um profissional em formação na área de **Data Science e Análise de Dados**, com foco em:
+Vim da operação comercial. Conheço de perto o fluxo de venda, o comportamento do cliente e a logística da região, e uso isso para definir o que vale medir.
 
-- Análise exploratória de dados
-- Dashboards interativos com Streamlit
-- Automação de processos
-- Visualização de dados com Plotly
-- Processamento e análise em Databricks
+> **In English:** E-commerce assistant also working in data analysis, based in Manaus, Brazil. I turn data into insights for management and build PySpark and Databricks pipelines that deliver automated reports and alerts for e-commerce operations in the Amazon region.
 
-Tenho interesse em transformar dados em insights úteis para tomada de decisão e em desenvolver soluções que facilitem o dia a dia através da automação.
+## O que faço no trabalho
 
----
+- **Relatórios automatizados:** jobs agendados no Databricks, com execuções semanais e mensais e envio por e-mail em HTML.
+- **Alertas operacionais:** pipelines para acompanhar cancelamentos de pedidos e atrasos de faturamento.
+- **Acompanhamento comercial:** análises de desempenho de vendedores e de expansão para novas cidades.
+- **Migração de plataforma:** adaptação de jobs do Hive Metastore para o Unity Catalog.
 
-# 🚀 Tecnologias e Ferramentas
+O código e os dados desses projetos são internos e não estão publicados aqui.
 
-<p align="left">
+## Projeto em destaque
 
-<img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"/>
-<img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg"/>
-<img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg"/>
-<img height="40" src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/plotly.svg"/>
-<img height="40" src="https://streamlit.io/images/brand/streamlit-mark-color.png"/>
-<img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apache/apache-original.svg"/>
-<img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg"/>
-<img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg"/>
-<img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg"/>
+### [online-retail-analytics](https://github.com/LuanRob/online-retail-analytics)
 
-</p>
+Pipeline em Python sobre o dataset público UCI Online Retail II, com 1.067.371 linhas de transações entre 2009 e 2011.
 
----
+- Limpeza com separação de vendas, cancelamentos e ajustes operacionais
+- Segmentação de clientes por RFM
+- Retenção mensal por cohort
+- [Relatório de qualidade dos dados](https://github.com/LuanRob/online-retail-analytics/blob/main/reports/data_quality_report.md), com a justificativa de cada regra
 
-# 📊 Projetos em Destaque
+**Stack:** Python, pandas, PyArrow e pytest
 
-### 📊 Dashboard de Vendas
-Dashboard interativo em Streamlit com filtros, métricas e gráficos interativos.
+## Stack
 
-🔗 https://github.com/LuanRob/dashbboard_vendas_curso
+| Uso | Ferramentas |
+|---|---|
+| Processamento de dados | PySpark, Python, pandas, SQL |
+| Plataforma | Databricks, Delta Lake, Unity Catalog |
+| Visualização | Plotly, Matplotlib, Seaborn, Streamlit |
+| Desenvolvimento | Git, VS Code, Jupyter |
 
----
+## Formação
 
-### 📈 Análise Exploratória de Dados
-Projeto de análise de dataset real com visualizações e insights.
+- Tecnólogo em Gestão da Tecnologia da Informação, Ceuni-Fametro (2025)
+- Em andamento: Data Engineer Learning Plan, Databricks Academy
 
-🔗 https://github.com/LuanRob/projeto_data_science
+## Contato
 
----
-
-# ☁️ Databricks
-
-Experiência com notebooks, manipulação de dados e análise em ambiente distribuído para grandes volumes de dados.
-
----
-
-# 🌐 Contato
-
-<p align="left">
-
-<a href="https://www.linkedin.com/in/luan-robert-192495133/">
-<img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="mailto:luanroberth22@gmail.com">
-<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://www.kaggle.com/luanrobert">
-<img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white"/>
-</a>
-
-<a href="https://github.com/LuanRob?tab=followers">
-<img src="https://img.shields.io/github/followers/LuanRob?style=for-the-badge"/>
-</a>
-
-</p>
-
----
-
-# 📊 Estatísticas
-
-<p>
-  <img 
-    height="170" 
-    src="https://github-readme-stats.vercel.app/api?username=LuanRob&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br" 
-  />
-
-  <img 
-    height="170" 
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=LuanRob&theme=tokyonight&layout=compact" 
-  />
-</p>
+[LinkedIn](https://www.linkedin.com/in/luan-robert-dados/) | [E-mail](mailto:luanroberth22@gmail.com) | [Kaggle](https://www.kaggle.com/luanrobert)
